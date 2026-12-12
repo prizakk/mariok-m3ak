@@ -1,0 +1,16 @@
+{
+  "name": "Mariok m3ak",
+  "short_name": "Mariok m3ak",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7f4",
+  "theme_color": "#1b4332",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
